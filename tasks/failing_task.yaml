@@ -1,0 +1,6 @@
+title: 예시 과제 — 실패·에스컬레이션 경로
+requirements:
+  - id: u1
+    goal: 0으로 나누면 오류 메시지를 출력하고 종료 코드 2로 끝난다
+    done_when: "python3 app.py 1 / 0 의 종료 코드가 2"
+    check: "python3 app.py 1 / 0; test $? -eq 2"
