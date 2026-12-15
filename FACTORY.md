@@ -96,7 +96,8 @@ The factories that lose points here are the ones that design stage 1 around stag
   deterministic stand-in for the handoff loop (a plan → build → verify cycle with permission
   checks and a three-strike escalation) and ran it against a toy task. It proved the message
   shape and the escalation rule, and it proved nothing about whether a model can follow them.
-  It lives outside the submitted repository: a simulator is not the factory.
+  It was removed from this repository before the submitted tree was laid out — the commits
+  that added and removed it are still in the history — because a simulator is not the factory.
 - **Gemini CLI on a free Google account.** Our first plan was three seats on the free tier
   of Gemini CLI. That free tier no longer serves personal Google accounts, so the plan would
   have met a login wall on the first day. We moved to harnesses that have a free path today,
